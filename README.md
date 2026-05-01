@@ -44,4 +44,4 @@ O objetivo é praticar conceitos de POO como:
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
+https://github.com/fmorais-dev/fmorais-bank-system
